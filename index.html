@@ -41,6 +41,7 @@
             padding: 0 20px;
         }
         
+        /* Header */
         header {
             background-color: rgba(10, 25, 47, 0.95);
             backdrop-filter: blur(10px);
@@ -57,6 +58,7 @@
             align-items: center;
         }
         
+        /* Логотип */
         .logo {
             display: flex;
             align-items: center;
@@ -213,6 +215,7 @@
             text-transform: uppercase;
         }
         
+        /* Навигация */
         nav ul {
             display: flex;
             list-style: none;
@@ -278,6 +281,7 @@
             to { transform: rotate(0deg); }
         }
         
+        /* Hero секция */
         .hero {
             background: linear-gradient(rgba(10, 25, 47, 0.95), rgba(10, 25, 47, 0.98));
             padding: 6rem 0 4rem;
@@ -361,6 +365,7 @@
             transform: translateY(-3px);
         }
         
+        /* Секции */
         section {
             padding: 5rem 0;
         }
@@ -394,6 +399,7 @@
             line-height: 1.8;
         }
         
+        /* О компании */
         .about-content {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -449,6 +455,7 @@
             transform: scale(1.02);
         }
         
+        /* Услуги */
         .services {
             background-color: var(--secondary);
         }
@@ -491,6 +498,7 @@
             line-height: 1.7;
         }
         
+        /* Экспертиза */
         .expertise-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -525,6 +533,7 @@
             line-height: 1.6;
         }
         
+        /* Контакты */
         .contact {
             background-color: var(--primary);
             border-top: var(--border);
@@ -575,6 +584,7 @@
             line-height: 1.6;
         }
         
+        /* Футер */
         footer {
             background-color: var(--primary);
             color: var(--gray);
@@ -583,9 +593,6 @@
         }
         
         .footer-content {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 3rem;
             margin-bottom: 2rem;
         }
         
@@ -597,21 +604,29 @@
         }
         
         .footer-logo .logo-graphic {
-            width: 50px;
-            height: 50px;
+            width: 70px;
+            height: 70px;
         }
         
         .footer-logo-text h3 {
-            font-size: 1.3rem;
-            color: var(--light);
+            font-size: 1.6rem;
+            font-weight: 700;
+            line-height: 1;
+            background: linear-gradient(to right, var(--light), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+            text-transform: uppercase;
             margin-bottom: 5px;
         }
         
         .footer-logo-text p {
             font-size: 0.9rem;
             line-height: 1.6;
+            color: var(--gray);
         }
         
+        /* Соцсети */
         .social-links {
             display: flex;
             gap: 1rem;
@@ -688,6 +703,7 @@
             font-size: 0.9rem;
         }
         
+        /* Адаптив */
         @media (max-width: 992px) {
             .about-content {
                 grid-template-columns: 1fr;
@@ -702,9 +718,9 @@
                 grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
             }
             
-            .footer-content {
-                grid-template-columns: 1fr;
-                gap: 2rem;
+            .footer-logo .logo-graphic {
+                width: 60px;
+                height: 60px;
             }
         }
         
@@ -756,6 +772,11 @@
             .section-title h2 {
                 font-size: 1.8rem;
             }
+            
+            .footer-logo .logo-graphic {
+                width: 55px;
+                height: 55px;
+            }
         }
         
         @media (max-width: 576px) {
@@ -771,19 +792,15 @@
                 grid-template-columns: 1fr;
             }
             
-            .logo-graphic {
+            .footer-logo .logo-graphic {
                 width: 50px;
                 height: 50px;
-            }
-            
-            .logo-center {
-                width: 32px;
-                height: 32px;
             }
         }
     </style>
 </head>
 <body>
+    <!-- Шапка -->
     <header id="header">
         <div class="container header-content">
             <a href="#" class="logo">
@@ -821,6 +838,7 @@
         </div>
     </header>
 
+    <!-- Главный баннер -->
     <section class="hero">
         <div class="container hero-content">
             <h1>ПИК-Интегратор: <span class="highlight">Интеллектуальная автоматизация</span></h1>
@@ -832,6 +850,7 @@
         </div>
     </section>
 
+    <!-- О компании -->
     <section id="about">
         <div class="container">
             <div class="section-title">
@@ -855,6 +874,7 @@
         </div>
     </section>
 
+    <!-- Услуги -->
     <section id="services" class="services">
         <div class="container">
             <div class="section-title">
@@ -890,6 +910,7 @@
         </div>
     </section>
 
+    <!-- Экспертиза -->
     <section id="expertise">
         <div class="container">
             <div class="section-title">
@@ -921,6 +942,7 @@
         </div>
     </section>
 
+    <!-- Контакты -->
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-title">
@@ -974,36 +996,37 @@
         </div>
     </section>
 
+    <!-- Футер -->
     <footer>
         <div class="container">
             <div class="footer-content">
-                <div>
-                    <div class="footer-logo">
-                        <div class="logo-graphic">
-                            <div class="logo-frame"></div>
-                            <div class="logo-base"></div>
-                            <div class="orbit"></div>
-                            <div class="logo-center">
-                                <div class="logo-text">ПИК</div>
-                            </div>
-                            <div class="center-dot"></div>
+                <div class="footer-logo">
+                    <div class="logo-graphic">
+                        <div class="logo-frame"></div>
+                        <div class="logo-base"></div>
+                        <div class="orbit"></div>
+                        <i class="fas fa-cog gear gear-large gear-top-right"></i>
+                        <i class="fas fa-cog gear gear-small gear-bottom-left"></i>
+                        <div class="logo-center">
+                            <div class="logo-text">ПИК</div>
                         </div>
-                        <div class="footer-logo-text">
-                            <h3>ПИК-Интегратор</h3>
-                            <p>Интеллектуальные решения для автоматизации производства и учета ресурсов. Проектирование, программирование, пуско-наладка.</p>
-                        </div>
+                        <div class="center-dot"></div>
                     </div>
-                    <div class="social-links">
-                        <a href="https://t.me/your-telegram" class="social-link telegram" title="Telegram">
-                            <i class="fab fa-telegram-plane"></i>
-                        </a>
-                        <a href="https://wa.me/79874222587" class="social-link whatsapp" title="WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                        <a href="mailto:andrey.kama@mail.ru" class="social-link email" title="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
+                    <div class="footer-logo-text">
+                        <h3>ПИК-Интегратор</h3>
+                        <p>Интеллектуальные решения для автоматизации производства и учета ресурсов. Проектирование, программирование, пуско-наладка.</p>
                     </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://t.me/your-telegram" class="social-link telegram" title="Telegram">
+                        <i class="fab fa-telegram-plane"></i>
+                    </a>
+                    <a href="https://wa.me/79874222587" class="social-link whatsapp" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:andrey.kama@mail.ru" class="social-link email" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
                 </div>
             </div>
             
